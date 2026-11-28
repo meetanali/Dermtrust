@@ -1,0 +1,11 @@
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+pillow
+python-docx
+lxml
+# steps 2-3 only:
+torch
+torchvision
